@@ -1,0 +1,6 @@
+{
+  "name": "Inducción SENA Interactiva",
+  "description": "Prototipo educativo para fortalecer la apropiación de la Identidad SENA y el Reglamento del Aprendiz, con evaluación diagnóstica por ficha y sensibilización en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

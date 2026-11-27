@@ -1,0 +1,40 @@
+{
+  "fichas": [
+    {
+      "id": "ficha-2904512",
+      "code": "2904512",
+      "programName": "Análisis y Desarrollo de Software",
+      "instructorName": "Instructor Líder de Inducción",
+      "jornada": "Diurna",
+      "status": "Activa",
+      "createdAt": "2026-11-25T19:10:21.576Z"
+    },
+    {
+      "id": "ficha-2981034",
+      "code": "2981034",
+      "programName": "Gestión Administrativa",
+      "instructorName": "Instructor Líder de Inducción",
+      "jornada": "Nocturna",
+      "status": "Activa",
+      "createdAt": "2026-11-25T19:10:21.577Z"
+    }
+  ],
+  "checkIns": [],
+  "evaluations": [],
+  "videos": [
+    {
+      "id": "presentacion",
+      "title": "Presentación Institucional SENA",
+      "description": "Recorrido por la misión, presencia regional, ambientes de formación y oportunidades de etapa productiva para nuevos aprendices.",
+      "youtubeUrl": "",
+      "updatedAt": "2026-11-25T19:10:21.577Z"
+    },
+    {
+      "id": "himno",
+      "title": "Himno Oficial del SENA",
+      "description": "Interpretación institucional del Himno del SENA (Letra: Luis Alfredo Sarmiento · Música: Daniel Marlez) con guía por estrofas.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=PvwEJWhSjYE",
+      "updatedAt": "2026-11-25T19:19:00.000Z"
+    }
+  ]
+}
